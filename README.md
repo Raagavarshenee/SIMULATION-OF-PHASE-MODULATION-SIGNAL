@@ -91,5 +91,4 @@ xgrid();
 <img width="3211" height="2055" alt="WhatsApp Image 2026-12-30 at 8 04 10 AM" src="https://github.com/user-attachments/assets/dabd21be-c205-4a6a-92e6-16cfc3939fc6" />
 
 # RESULT
-<img width="1600" height="486" alt="image" src="https://github.com/user-attachments/assets/6bf255ec-3a12-4d65-b88b-815ec29258f4" />
-
+Phase modulation signal is generated and analysed using scilab software.
