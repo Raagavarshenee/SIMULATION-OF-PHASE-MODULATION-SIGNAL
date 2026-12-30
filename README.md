@@ -48,50 +48,47 @@ Execute the code.
 If any Error, correct it in code and execute again.
 
 # CODE
-<pre>
 clc;
 clear;
-close;
-am = 4;        
-fm = 100;      
-ac = 6;       
-fc = 1000;    
-fs = 10000;    
-t = 0:1/fs:2/fm;
-kp = 1;      
-em = am * cos(2 * %pi * fm * t);
-ec = ac * cos(2 * %pi * fc * t);
-epm = ac * cos((2 * %pi * fc * t) + kp * em);
-figure(1);
-subplot(3,1,1);
-plot(t, em);
+
+// Input signals
+X = [5 8 10 12 15];
+Y = [2 4 6 8 10];
+
+// Number of samples
+N = length(X);
+
+// Mean
+mean_X = sum(X) / N;
+
+
+// Variance
+variance_X = sum((X - mean_X).^2) / N;
+
+
+// Display only values
+disp(mean_X);
+disp(variance_X);
+
+// Cross correlation
+Rxy = xcorr(X, Y);
+
+// Cross-correlation waveform
+figure();
+plot(Rxy);
+xlabel("Lag");
+ylabel("Cross Correlation");
+title("Cross Correlation Waveform");
 xgrid();
-title("Message Signal");
-xlabel("Time (s)");
-ylabel("Amplitude");
-subplot(3,1,2);
-plot(t, ec);
-xgrid();
-title("Carrier Signal");
-xlabel("Time (s)");
-ylabel("Amplitude");
-subplot(3,1,3);
-plot(t, epm);
-xgrid();
-title("Phase Modulated (PM) Signal");
-xlabel("Time (s)");
-ylabel("Amplitude"); 
-</pre>
 
 # TABULATION
-<img width="1600" height="1026" alt="image" src="https://github.com/user-attachments/assets/85a3e9a4-9d6e-43af-a97d-81287eda6aee" />
+<img width="3531" height="2160" alt="WhatsApp Image 2026-12-30 at 8 01 49 AM" src="https://github.com/user-attachments/assets/10fc8069-528f-4d78-ab38-8af863b4d2e6" />
 
 # CALCULATION
-<img width="923" height="1479" alt="image" src="https://github.com/user-attachments/assets/c2cd8227-fade-4809-8683-75ef070082f7" />
-<img width="905" height="1498" alt="image" src="https://github.com/user-attachments/assets/9c80e531-23b7-4a8c-ac14-47fa30a3f5e5" />
+<img width="899" height="1599" alt="WhatsApp Image 2026-12-29 at 6 12 39 PM" src="https://github.com/user-attachments/assets/e93a55ee-9b23-4b48-adb9-40281a12e1e0" />
 
 # MODEL GRAPH
-<img width="1595" height="1036" alt="image" src="https://github.com/user-attachments/assets/32240dfd-8221-44cf-aea7-af8ef96a0c6e" />
+<img width="3211" height="2055" alt="WhatsApp Image 2026-12-30 at 8 04 10 AM" src="https://github.com/user-attachments/assets/dabd21be-c205-4a6a-92e6-16cfc3939fc6" />
 
 # RESULT
 <img width="1600" height="486" alt="image" src="https://github.com/user-attachments/assets/6bf255ec-3a12-4d65-b88b-815ec29258f4" />
