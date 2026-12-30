@@ -90,5 +90,9 @@ xgrid();
 # MODEL GRAPH
 <img width="3211" height="2055" alt="WhatsApp Image 2026-12-30 at 8 04 10 AM" src="https://github.com/user-attachments/assets/dabd21be-c205-4a6a-92e6-16cfc3939fc6" />
 
+MARK SPLIT-UP:
+<img width="1599" height="899" alt="WhatsApp Image 2026-12-30 at 2 30 05 PM" src="https://github.com/user-attachments/assets/60c8730e-9c09-47d6-bca7-d71c8123b6f6" />
+
+
 # RESULT
 Phase modulation signal is generated and analysed using scilab software.
